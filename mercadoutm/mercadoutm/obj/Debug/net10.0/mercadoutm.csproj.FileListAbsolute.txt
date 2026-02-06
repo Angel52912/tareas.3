@@ -1,0 +1,14 @@
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\bin\Debug\net10.0\mercadoutm.exe
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\bin\Debug\net10.0\mercadoutm.deps.json
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\bin\Debug\net10.0\mercadoutm.runtimeconfig.json
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\bin\Debug\net10.0\mercadoutm.dll
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\bin\Debug\net10.0\mercadoutm.pdb
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\mercadoutm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\mercadoutm.AssemblyInfoInputs.cache
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\mercadoutm.AssemblyInfo.cs
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\mercadoutm.csproj.CoreCompileInputs.cache
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\mercadoutm.dll
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\refint\mercadoutm.dll
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\mercadoutm.pdb
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\mercadoutm.genruntimeconfig.cache
+C:\Users\angel\Pictures\raiz\mercadoutm\mercadoutm\obj\Debug\net10.0\ref\mercadoutm.dll
